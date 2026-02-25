@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:help.figma.com)",
+      "mcp__figma-remote-mcp__generate_diagram"
+    ]
+  }
+}

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Low-Fidelity Wireframes - Mobile Banking App</title>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #E0E0E0; font-family: Arial, sans-serif; display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; padding: 40px; }
+
+  .label { text-align: center; font-size: 14px; color: #555; margin-bottom: 12px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+
+  .phone {
+    width: 375px; height: 812px;
+    background: #FFFFFF;
+    border-radius: 40px;
+    border: 3px solid #999;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+
+  .status-bar {
+    height: 44px; background: #F5F5F5;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 24px; font-size: 12px; color: #666;
+  }
+
+  .screen-content { padding: 0; height: calc(100% - 44px); overflow: hidden; }
+
+  /* Grayscale palette */
+  .bg-white { background: #FFFFFF; }
+  .bg-light { background: #F5F5F5; }
+  .bg-medium { background: #9E9E9E; }
+  .bg-dark { background: #424242; }
+  .bg-darker { background: #333333; }
+
+  .text-dark { color: #212121; }
+  .text-medium { color: #757575; }
+  .text-light { color: #BDBDBD; }
+  .text-white { color: #FFFFFF; }
+
+  /* Common components */
+  .input-field {
+    width: 100%; height: 52px;
+    border: 2px solid #BDBDBD; border-radius: 10px;
+    padding: 0 16px; font-size: 14px; color: #757575;
+    display: flex; align-items: center; background: #FFF;
+  }
+  .input-field .icon { width: 20px; height: 20px; background: #BDBDBD; border-radius: 4px; margin-right: 12px; flex-shrink: 0; }
+
+  .btn-primary {
+    width: 100%; height: 52px; background: #424242;
+    border-radius: 10px; display: flex; align-items: center;
+    justify-content: center; color: #FFF; font-size: 16px; font-weight: bold;
+  }
+
+  .btn-secondary {
+    width: 100%; height: 52px; background: #FFF;
+    border: 2px solid #424242; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    color: #424242; font-size: 16px; font-weight: bold;
+  }
+
+  .top-bar {
+    height: 56px; background: #424242;
+    display: flex; align-items: center; padding: 0 16px;
+    color: #FFF; font-size: 18px; font-weight: bold;
+  }
+  .top-bar .back { width: 24px; height: 24px; border: 2px solid #FFF; border-radius: 4px; margin-right: 12px; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+
+  .card {
+    background: #FFF; border-radius: 12px;
+    border: 1.5px solid #E0E0E0; padding: 16px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== LOGIN SCREEN ==================== -->
+<div>
+  <div class="label">Login Screen</div>
+  <div class="phone">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>||||  WiFi  100%</span>
+    </div>
+    <div class="screen-content" style="background: #F5F5F5; display: flex; flex-direction: column; justify-content: center; padding: 32px;">
+
+      <!-- Logo placeholder -->
+      <div style="text-align: center; margin-bottom: 40px;">
+        <div style="width: 72px; height: 72px; background: #9E9E9E; border-radius: 16px; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center;">
+          <div style="width: 36px; height: 36px; background: #FFF; border-radius: 4px;"></div>
+        </div>
+        <div style="font-size: 24px; font-weight: bold; color: #212121;">SecureBank</div>
+        <div style="font-size: 13px; color: #757575; margin-top: 4px;">Your Trusted Banking Partner</div>
+      </div>
+
+      <!-- Email -->
+      <div style="margin-bottom: 16px;">
+        <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Email Address</div>
+        <div class="input-field">
+          <div class="icon"></div>
+          <span>user@example.com</span>
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div style="margin-bottom: 8px;">
+        <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Password</div>
+        <div class="input-field">
+          <div class="icon"></div>
+          <span>••••••••</span>
+          <div style="margin-left: auto; width: 20px; height: 20px; background: #BDBDBD; border-radius: 50%;"></div>
+        </div>
+      </div>
+
+      <div style="text-align: right; margin-bottom: 32px;">
+        <span style="font-size: 13px; color: #757575; text-decoration: underline;">Forgot Password?</span>
+      </div>
+
+      <!-- Login Button -->
+      <div class="btn-primary" style="margin-bottom: 16px;">Log In</div>
+
+      <div style="text-align: center; font-size: 13px; color: #757575;">
+        Don't have an account? <span style="color: #424242; font-weight: bold; text-decoration: underline;">Sign Up</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== DASHBOARD SCREEN ==================== -->
+<div>
+  <div class="label">Dashboard Screen</div>
+  <div class="phone">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>||||  WiFi  100%</span>
+    </div>
+    <div class="screen-content" style="background: #F5F5F5;">
+
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div style="width: 28px; height: 28px; background: #FFF; border-radius: 4px; margin-right: 10px;"></div>
+        <span>SecureBank</span>
+        <div style="margin-left: auto; width: 24px; height: 24px; border: 2px solid #FFF; border-radius: 4px;"></div>
+      </div>
+
+      <div style="padding: 20px;">
+        <!-- Welcome -->
+        <div style="font-size: 14px; color: #757575;">Welcome back,</div>
+        <div style="font-size: 22px; font-weight: bold; color: #212121; margin-bottom: 20px;">John Doe</div>
+
+        <!-- Balance Card -->
+        <div style="background: #424242; border-radius: 16px; padding: 24px; margin-bottom: 24px;">
+          <div style="font-size: 13px; color: #BDBDBD;">Total Balance</div>
+          <div style="font-size: 28px; font-weight: bold; color: #FFF; margin: 8px 0 4px;">Rs. 125,450.00</div>
+          <div style="font-size: 12px; color: #BDBDBD;">Savings Account  ****4582</div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div style="font-size: 16px; font-weight: bold; color: #212121; margin-bottom: 14px;">Quick Actions</div>
+        <div style="display: flex; gap: 10px; margin-bottom: 24px;">
+          <div style="flex: 1; background: #FFF; border: 1.5px solid #E0E0E0; border-radius: 12px; padding: 14px 0; text-align: center;">
+            <div style="width: 40px; height: 40px; background: #E0E0E0; border-radius: 10px; margin: 0 auto 8px;"></div>
+            <div style="font-size: 11px; color: #424242; font-weight: 600;">Transfer</div>
+          </div>
+          <div style="flex: 1; background: #FFF; border: 1.5px solid #E0E0E0; border-radius: 12px; padding: 14px 0; text-align: center;">
+            <div style="width: 40px; height: 40px; background: #E0E0E0; border-radius: 10px; margin: 0 auto 8px;"></div>
+            <div style="font-size: 11px; color: #424242; font-weight: 600;">Pay Bills</div>
+          </div>
+          <div style="flex: 1; background: #FFF; border: 1.5px solid #E0E0E0; border-radius: 12px; padding: 14px 0; text-align: center;">
+            <div style="width: 40px; height: 40px; background: #E0E0E0; border-radius: 10px; margin: 0 auto 8px;"></div>
+            <div style="font-size: 11px; color: #424242; font-weight: 600;">QR Pay</div>
+          </div>
+          <div style="flex: 1; background: #FFF; border: 1.5px solid #E0E0E0; border-radius: 12px; padding: 14px 0; text-align: center;">
+            <div style="width: 40px; height: 40px; background: #E0E0E0; border-radius: 10px; margin: 0 auto 8px;"></div>
+            <div style="font-size: 11px; color: #424242; font-weight: 600;">History</div>
+          </div>
+        </div>
+
+        <!-- Recent Transactions -->
+        <div style="font-size: 16px; font-weight: bold; color: #212121; margin-bottom: 12px;">Recent Transactions</div>
+        <div class="card" style="margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 13px; color: #424242;">Netflix Subscription</span>
+          <span style="font-size: 13px; color: #757575; font-weight: 600;">- Rs. 1,200.00</span>
+        </div>
+        <div class="card" style="margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 13px; color: #424242;">Salary Credit</span>
+          <span style="font-size: 13px; color: #424242; font-weight: 600;">+ Rs. 85,000.00</span>
+        </div>
+        <div class="card" style="display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 13px; color: #424242;">Electricity Bill</span>
+          <span style="font-size: 13px; color: #757575; font-weight: 600;">- Rs. 3,450.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== FUND TRANSFER SCREEN ==================== -->
+<div>
+  <div class="label">Fund Transfer Screen</div>
+  <div class="phone">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>||||  WiFi  100%</span>
+    </div>
+    <div class="screen-content" style="background: #F5F5F5;">
+
+      <div class="top-bar">
+        <div class="back">&lt;</div>
+        <span>Fund Transfer</span>
+      </div>
+
+      <div style="padding: 24px;">
+        <div style="font-size: 18px; font-weight: bold; color: #212121; margin-bottom: 4px;">Transfer Details</div>
+        <div style="font-size: 13px; color: #757575; margin-bottom: 24px;">Available Balance: Rs. 125,450.00</div>
+
+        <!-- Recipient Name -->
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Recipient Name</div>
+          <div class="input-field">
+            <div class="icon"></div>
+            <span>Enter recipient name</span>
+          </div>
+        </div>
+
+        <!-- Account Number -->
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Account Number</div>
+          <div class="input-field">
+            <div class="icon"></div>
+            <span>Enter account number</span>
+          </div>
+        </div>
+
+        <!-- Amount -->
+        <div style="margin-bottom: 16px;">
+          <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Amount (Rs.)</div>
+          <div class="input-field">
+            <div class="icon"></div>
+            <span>Enter amount</span>
+          </div>
+        </div>
+
+        <!-- Note -->
+        <div style="margin-bottom: 32px;">
+          <div style="font-size: 13px; color: #757575; margin-bottom: 6px;">Note (Optional)</div>
+          <div class="input-field">
+            <div class="icon"></div>
+            <span>Add a note</span>
+          </div>
+        </div>
+
+        <div class="btn-primary">Continue</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONFIRMATION SCREEN ==================== -->
+<div>
+  <div class="label">Confirmation Screen</div>
+  <div class="phone">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>||||  WiFi  100%</span>
+    </div>
+    <div class="screen-content" style="background: #F5F5F5;">
+
+      <div class="top-bar">
+        <div class="back">&lt;</div>
+        <span>Confirm Transfer</span>
+      </div>
+
+      <div style="padding: 24px;">
+        <div style="font-size: 18px; font-weight: bold; color: #212121; margin-bottom: 4px;">Transaction Summary</div>
+        <div style="font-size: 13px; color: #757575; margin-bottom: 24px;">Please review the details below</div>
+
+        <div class="card">
+          <!-- From -->
+          <div style="display: flex; margin-bottom: 14px;">
+            <div style="width: 120px; font-size: 13px; color: #757575;">From Account</div>
+            <div style="font-size: 13px; color: #212121; font-weight: 600;">Savings ****4582</div>
+          </div>
+          <div style="height: 1px; background: #E0E0E0; margin-bottom: 14px;"></div>
+
+          <!-- Recipient -->
+          <div style="display: flex; margin-bottom: 14px;">
+            <div style="width: 120px; font-size: 13px; color: #757575;">Recipient</div>
+            <div style="font-size: 13px; color: #212121; font-weight: 600;">Jane Smith</div>
+          </div>
+          <div style="height: 1px; background: #E0E0E0; margin-bottom: 14px;"></div>
+
+          <!-- Account -->
+          <div style="display: flex; margin-bottom: 14px;">
+            <div style="width: 120px; font-size: 13px; color: #757575;">Account No.</div>
+            <div style="font-size: 13px; color: #212121; font-weight: 600;">1234567890</div>
+          </div>
+          <div style="height: 1px; background: #E0E0E0; margin-bottom: 14px;"></div>
+
+          <!-- Amount -->
+          <div style="display: flex; margin-bottom: 14px;">
+            <div style="width: 120px; font-size: 13px; color: #757575;">Amount</div>
+            <div style="font-size: 13px; color: #212121; font-weight: 600;">Rs. 5,000.00</div>
+          </div>
+          <div style="height: 1px; background: #E0E0E0; margin-bottom: 14px;"></div>
+
+          <!-- Note -->
+          <div style="display: flex;">
+            <div style="width: 120px; font-size: 13px; color: #757575;">Note</div>
+            <div style="font-size: 13px; color: #212121; font-weight: 600;">Monthly rent</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 32px;">
+          <div class="btn-primary" style="margin-bottom: 12px;">Confirm & Transfer</div>
+          <div class="btn-secondary">Cancel</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SUCCESS SCREEN ==================== -->
+<div>
+  <div class="label">Success Screen</div>
+  <div class="phone">
+    <div class="status-bar">
+      <span>9:41</span>
+      <span>||||  WiFi  100%</span>
+    </div>
+    <div class="screen-content" style="background: #F5F5F5; display: flex; flex-direction: column; justify-content: center; padding: 32px;">
+
+      <!-- Success Icon -->
+      <div style="text-align: center; margin-bottom: 24px;">
+        <div style="width: 88px; height: 88px; border-radius: 50%; border: 4px solid #616161; margin: 0 auto; display: flex; align-items: center; justify-content: center;">
+          <div style="font-size: 40px; color: #616161;">&#10003;</div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-bottom: 8px;">
+        <div style="font-size: 22px; font-weight: bold; color: #424242;">Transfer Successful!</div>
+      </div>
+      <div style="text-align: center; font-size: 13px; color: #757575; margin-bottom: 32px;">
+        Your funds have been transferred successfully.
+      </div>
+
+      <!-- Details Card -->
+      <div class="card" style="margin-bottom: 32px;">
+        <div style="font-size: 15px; font-weight: bold; color: #212121; margin-bottom: 12px;">Transaction Details</div>
+        <div style="height: 1px; background: #E0E0E0; margin-bottom: 12px;"></div>
+
+        <div style="margin-bottom: 10px;">
+          <div style="font-size: 11px; color: #757575;">Recipient</div>
+          <div style="font-size: 14px; color: #212121; font-weight: 600;">Jane Smith</div>
+        </div>
+        <div style="margin-bottom: 10px;">
+          <div style="font-size: 11px; color: #757575;">Amount</div>
+          <div style="font-size: 14px; color: #212121; font-weight: 600;">Rs. 5,000.00</div>
+        </div>
+        <div style="margin-bottom: 10px;">
+          <div style="font-size: 11px; color: #757575;">Status</div>
+          <div style="font-size: 14px; color: #212121; font-weight: 600;">Completed</div>
+        </div>
+        <div>
+          <div style="font-size: 11px; color: #757575;">Ref No.</div>
+          <div style="font-size: 14px; color: #212121; font-weight: 600;">TXN83749201</div>
+        </div>
+      </div>
+
+      <div class="btn-primary">Back to Dashboard</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
