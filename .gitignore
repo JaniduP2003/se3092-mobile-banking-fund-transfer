@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files
+*.iml
+.idea/
+**/.idea/
+.vscode/
+
+# Gradle and local machine settings
+.gradle/
+**/.gradle/
+.kotlin/
+local.properties
+**/local.properties
+**/gradle-daemon-jvm.properties
+
+# Build outputs
+build/
+**/build/
+captures/
+**/captures/
+.externalNativeBuild/
+**/.externalNativeBuild/
+.cxx/
+**/.cxx/
+
+# Android artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+**/keystore.properties
+**/signing.properties
+
+# Logs
+*.log
+
+# Misc
+.project
+.settings/
+.classpath
